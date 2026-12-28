@@ -1,9 +1,11 @@
 // one past repair of a real project (click, BSD-3-Clause, only read), done by the loop with an open ai on this machine. nothing is sent there
-import { execFileSync, spawn } from "node:child_process"; import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"; import { join } from "node:path"; import { tape } from "./tape.mjs";
+import { execFileSync, spawn, spawnSync } from "node:child_process"; import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs"; import { join } from "node:path"; import { tape } from "./tape.mjs";
 const rec = await tape(+(process.env.AI_PORT || 9400));
 const [loop, arm, id] = process.argv.slice(2), here = f => readFileSync(new URL(f, import.meta.url), "utf8"), { commit, task } = JSON.parse(here("jobs.json"))[id], T = process.env.RUNNER_TEMP, at = join(T, "click"), sh = (c, a, cwd = at) => execFileSync(c, a, { cwd, encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], maxBuffer: 1e9 });
 sh("git", ["clone", "-q", process.env.CLICK || "https://github.com/pallets/click", at], T); sh("git", ["checkout", "-q", "-B", "main", `${commit}~1`]); sh("git", ["remote", "remove", "origin"]);
 try { sh("python3", ["-m", "venv", join(T, "py")], T); } catch { sh("python3", ["-m", "virtualenv", "-q", join(T, "py")], T); } sh(join(T, "py/bin/pip"), ["install", "-q", "pytest>=8.4,<9", "-e", at], T);
+// some machines print an error of their own at every start of python, and an ai takes it for one of the project
+for (let i = 0; i < 5; i++) { const m = /No module named '([\w.]+)'/.exec(spawnSync(join(T, "py/bin/python"), ["-c", "0"], { cwd: at, encoding: "utf8", env: { PATH: process.env.PATH, HOME: process.env.HOME } }).stderr ?? "")?.[1]; if (!m) break; try { sh(join(T, "py/bin/pip"), ["install", "-q", m.split(".")[0]], T); } catch { break; } }
 const said = existsSync(new URL("said.json", import.meta.url)) ? JSON.parse(here("said.json")) : [];
 if (arm === "guide") writeFileSync(join(at, "AGENTS.md"), here("guide.md"));
 mkdirSync(join(at, ".github/loop"), { recursive: true }); writeFileSync(join(at, ".github/loop/loop.json"), JSON.stringify({ worker: "custom:open", checker: "custom:open", servers: { custom: `http://localhost:${rec.port}/v1` }, dollars: 1, label: "loop", checks: [`python -m pytest -q -x${id === "pager" ? "" : ' -k "not pager"'}`], ...(arm === "said" ? { said } : {}) }));
