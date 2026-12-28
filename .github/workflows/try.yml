@@ -1,0 +1,54 @@
+name: try
+on:
+  push:
+    branches: [main]
+    paths: [".github/try/**"]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      plan: ${{ steps.read.outputs.plan }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: read
+        run: echo "plan=$(tr -d '\n' < .github/try/plan.json)" >> "$GITHUB_OUTPUT"
+  try:
+    needs: plan
+    name: ${{ matrix.one.ai }} ${{ matrix.one.arm }} ${{ matrix.one.task }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        one: ${{ fromJSON(needs.plan.outputs.plan) }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: get the loop
+        run: curl -fsL "$LOOP_FILE" -o "$RUNNER_TEMP/loop.mjs"
+        env:
+          LOOP_FILE: ${{ secrets.LOOP_FILE }}
+      - name: start an open ai on this machine
+        run: |
+          mkdir -p "$RUNNER_TEMP/ai/env" && cd "$RUNNER_TEMP/ai"
+          curl -fsSL --retry 3 "https://huggingface.co/$FILE" -o ai.gguf &
+          gh release download b13731 -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.*' || gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.*'
+          tar xf llama-*ubuntu-x64* -C env
+          wait %1
+          nohup "$(find env -name llama-server -type f | head -1)" -m ai.gguf --alias open -c 40960 -np 1 -t 4 -ub 1024 --host 127.0.0.1 --port 9400 --spec-type ngram-mod --cache-ram 1024 $FLAGS > server.log 2>&1 &
+          for i in $(seq 1 120); do curl -s 127.0.0.1:9400/health | grep -q ok && exit 0; sleep 1; done
+          tail -20 server.log; exit 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FILE: ${{ matrix.one.file }}
+          FLAGS: ${{ matrix.one.flags }}
+      - name: work
+        run: node .github/try/run.mjs "$RUNNER_TEMP/loop.mjs" "$ARM" "$TASK"
+        env:
+          ARM: ${{ matrix.one.arm }}
+          TASK: ${{ matrix.one.task }}
+      - name: how fast the ai was
+        if: always()
+        run: free -g | sed -n 2p; grep -E "eval time|error" "$RUNNER_TEMP/ai/server.log" | tail -80

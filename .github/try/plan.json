@@ -1,0 +1,121 @@
+[
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "none",
+  "task": "italy"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "said",
+  "task": "italy"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "none",
+  "task": "most"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "said",
+  "task": "most"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "none",
+  "task": "parts"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "said",
+  "task": "parts"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "none",
+  "task": "loyal"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "said",
+  "task": "loyal"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "none",
+  "task": "count"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "said",
+  "task": "count"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "none",
+  "task": "gift"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "arm": "said",
+  "task": "gift"
+ },
+ {
+  "ai": "gemma26",
+  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
+  "flags": "--reasoning-budget 0",
+  "arm": "said",
+  "task": "italy"
+ },
+ {
+  "ai": "gemma26",
+  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
+  "flags": "--reasoning-budget 0",
+  "arm": "said",
+  "task": "most"
+ },
+ {
+  "ai": "gemma26",
+  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
+  "flags": "--reasoning-budget 0",
+  "arm": "said",
+  "task": "parts"
+ },
+ {
+  "ai": "gemma26",
+  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
+  "flags": "--reasoning-budget 0",
+  "arm": "said",
+  "task": "loyal"
+ },
+ {
+  "ai": "gemma26",
+  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
+  "flags": "--reasoning-budget 0",
+  "arm": "said",
+  "task": "count"
+ }
+]
