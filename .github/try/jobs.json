@@ -90,5 +90,77 @@
  "defmap": {
   "commit": "3a3e0350",
   "task": "a text in default_map for an option with two values\n\nWith default_map={\"point\": \"3 4\"} an option with nargs=2 and type=int fails. The text must be split like the text of an environment variable: (3, 4). The same for type=(str, str): \"hello world\" gives (\"hello\", \"world\"). Tuples and lists in default_map and values from the command line work as before."
+ },
+ "pluck": {
+  "commit": "5761beab",
+  "task": "Pluck ignores an empty data_key\n\nA schema has value = fields.Integer(data_key=\"\"), and an empty text is a valid name there. fields.Pluck(ChildSchema, \"value\") on this field doesn't work: loading {\"child\": 2} complains about an unknown field, and dumping fails with a KeyError. Both must work as with every other data_key, also with many=True.",
+  "from": "https://github.com/marshmallow-code/marshmallow",
+  "needs": [
+   "simplejson"
+  ],
+  "check": "python -m pytest -q -x"
+ },
+ "urlfrag": {
+  "commit": "902f99c4",
+  "task": "the URL check refuses a # right behind the host\n\nvalidate.URL() refuses \"http://example.org#fragment\" and \"http://user@example.com#fragment\". A fragment may follow an empty path, so both must be accepted. \"#frag\" alone must be accepted where relative URLs are allowed, with relative=True and also with absolute=False.",
+  "from": "https://github.com/marshmallow-code/marshmallow",
+  "needs": [
+   "simplejson"
+  ],
+  "check": "python -m pytest -q -x"
+ },
+ "enumnone": {
+  "commit": "ec2178c2",
+  "task": "an enum with None as a value refuses None\n\nclass Limit(Enum): all = float(\"inf\"); nothing = None. fields.Enum(Limit, by_value=True).deserialize(None) fails with \"Field may not be null.\", although None is one of the values. When nobody sets allow_none, it must be True for such a field with by_value, so None is accepted and stays None, as in every other field that allows it. Whoever sets allow_none=False keeps that.",
+  "from": "https://github.com/marshmallow-code/marshmallow",
+  "needs": [
+   "simplejson"
+  ],
+  "check": "python -m pytest -q -x"
+ },
+ "enummem": {
+  "commit": "024b5d09",
+  "task": "the Enum field accepts names that aren't members\n\nfields.Enum(Gender).deserialize(\"mro\") gives a method of the class and no error. The same with \"__class__\" and \"__members__\". Only the names of members may be accepted. Everything else must fail like a wrong name does now: \"Must be one of: male, female, non_binary.\"",
+  "from": "https://github.com/marshmallow-code/marshmallow",
+  "needs": [
+   "simplejson"
+  ],
+  "check": "python -m pytest -q -x"
+ },
+ "partial": {
+  "commit": "252090c7",
+  "task": "partial doesn't work for a nested field with a data_key\n\nPersonSchema has address = fields.Nested(AddressSchema, data_key=\"homeAddress\", required=True), and zip_code is required in AddressSchema. PersonSchema().load({\"homeAddress\": {\"city\": \"Springfield\"}}, partial=(\"address.zip_code\",)) still says that zip_code is missing. partial takes the names of the attributes, as it does at the top level, so this must load. Without partial the error must stay.",
+  "from": "https://github.com/marshmallow-code/marshmallow",
+  "needs": [
+   "simplejson"
+  ],
+  "check": "python -m pytest -q -x"
+ },
+ "phantom": {
+  "commit": "65374df0",
+  "task": "OneOf.options() gives choices that don't exist\n\nvalidate.OneOf([1, 2], [\"one\", \"two\", \"three\"]).options() gives a third pair, (\"\", \"three\"). There must be one pair for each choice, and labels that are left over are dropped. OneOf([], [\"extra\"]) gives no pair at all. With fewer labels than choices the missing labels stay empty, as now.",
+  "from": "https://github.com/marshmallow-code/marshmallow",
+  "needs": [
+   "simplejson"
+  ],
+  "check": "python -m pytest -q -x"
+ },
+ "constreq": {
+  "commit": "070dde08",
+  "task": "a Constant field can't be required\n\nfields.Constant(42, required=True) fails with a ValueError about load_default. It must be allowed. Loading always gives the constant then: {} gives 42, and {\"foo\": 99} gives 42 too. fields.Constant(None) must work as before.",
+  "from": "https://github.com/marshmallow-code/marshmallow",
+  "needs": [
+   "simplejson"
+  ],
+  "check": "python -m pytest -q -x"
+ },
+ "delta": {
+  "commit": "b4bdecd4",
+  "task": "TimeDelta takes True and breaks on very large numbers\n\nfields.TimeDelta().deserialize(True) gives one second. True and False must be refused with \"Not a valid period of time.\" And deserialize(2**1024) breaks with an OverflowError instead of a ValidationError. The message there must be \"Number too large.\"",
+  "from": "https://github.com/marshmallow-code/marshmallow",
+  "needs": [
+   "simplejson"
+  ],
+  "check": "python -m pytest -q -x"
  }
 }
