@@ -1,142 +1,62 @@
 [
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
+  "run": "demo.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
+  "flags": "--reasoning-effort low -c 49152",
+  "round": 6,
   "arm": "none",
-  "task": "envvar"
+  "task": "cash1"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
+  "run": "demo.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "enums"
+  "flags": "--reasoning-effort low -c 49152",
+  "round": 6,
+  "arm": "said",
+  "task": "cash1"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
+  "run": "demo.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
+  "flags": "--reasoning-effort low -c 49152",
+  "round": 6,
   "arm": "none",
-  "task": "suffix"
+  "task": "cash2"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
+  "run": "demo.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "hint"
+  "flags": "--reasoning-effort low -c 49152",
+  "round": 6,
+  "arm": "said",
+  "task": "cash2"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
+  "run": "demo.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
+  "flags": "--reasoning-effort low -c 49152",
+  "round": 6,
   "arm": "none",
-  "task": "showdef"
+  "task": "cash3"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
+  "run": "demo.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "flagval"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "funcmsg"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "usage"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "ansi"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "color"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "order"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "pager"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "bar"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920",
-  "round": 4,
-  "arm": "none",
-  "task": "path"
+  "flags": "--reasoning-effort low -c 49152",
+  "round": 6,
+  "arm": "said",
+  "task": "cash3"
  }
 ]

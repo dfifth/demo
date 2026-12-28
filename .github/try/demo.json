@@ -1,0 +1,9 @@
+{
+ "said": [
+  "in src/money.js, for “format amounts with two decimal places”: everything that handles amounts needs a test with an amount below zero too. we write refunds with the same code.",
+  "for “format amounts with two decimal places”: no. a refund of 50 cents is written \"0.50 €\" now, the minus is gone. it must be \"-0.50 €\", and a refund of 4 euros and 5 cents \"-4.05 €\"."
+ ],
+ "tasks": {
+  "cash": "round to 5 cents for cash\n\nin our shop in town people pay in cash, and we don't take coins of 1 and 2 cents. we need a function `cash` in `src/money.js`: it takes an amount in cents and gives it back rounded to the nearest 5 cents. 12.32 € becomes 12.30 €, 12.33 € becomes 12.35 €."
+ }
+}
