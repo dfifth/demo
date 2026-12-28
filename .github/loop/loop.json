@@ -8,6 +8,6 @@
     "npm test"
   ],
   "servers": {
-    "custom": "http://127.0.0.1:9400/v1"
+    "custom": "http://localhost:9400/v1"
   }
 }
