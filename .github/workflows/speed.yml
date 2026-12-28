@@ -1,0 +1,29 @@
+name: speed
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/speed.yml"]
+permissions:
+  contents: read
+jobs:
+  speed:
+    name: ${{ matrix.one.ai }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        one:
+          - { ai: oss20, file: ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf }
+          - { ai: gemma-e4b, file: unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf }
+    steps:
+      - run: |
+          mkdir env; curl -fsSL "https://huggingface.co/$FILE" -o ai.gguf &
+          gh release download b13731 -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.*' || gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.*'
+          ls -la; tar xf llama-*ubuntu-x64* -C env; wait %1; lscpu | grep -E "Model name|^CPU\(s\)|Thread|L3|avx" | cut -c1-120
+          b=$(find env -name llama-bench -type f | head -1); find env -name "*cpu*" | head -20
+          timeout 200 "$b" -m ai.gguf -t 2,4 -p 512 -n 0 -r 1 || true
+          timeout 200 "$b" -m ai.gguf -t 2,3,4 -p 0 -n 32 -r 1 || true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FILE: ${{ matrix.one.file }}
