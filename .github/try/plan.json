@@ -1,56 +1,29 @@
 [
  {
-  "ai": "oss20",
+  "ai": "speed",
+  "run": "speed.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low",
-  "round": 5,
-  "arm": "said",
-  "task": "italy"
+  "flags": "",
+  "arm": "release",
+  "task": "read"
  },
  {
-  "ai": "oss20",
+  "ai": "speed",
+  "run": "speed.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low",
-  "round": 5,
-  "arm": "said",
-  "task": "most"
+  "flags": "",
+  "arm": "own",
+  "task": "read"
  },
  {
-  "ai": "oss20",
+  "ai": "speed",
+  "run": "speed.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low",
-  "round": 5,
-  "arm": "said",
-  "task": "parts"
- },
- {
-  "ai": "oss20",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low",
-  "round": 5,
-  "arm": "said",
-  "task": "loyal"
- },
- {
-  "ai": "oss20",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low",
-  "round": 5,
-  "arm": "said",
-  "task": "count"
- },
- {
-  "ai": "oss20",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low",
-  "round": 5,
-  "arm": "said",
-  "task": "gift"
+  "flags": "",
+  "arm": "kleidi",
+  "task": "read"
  }
 ]
