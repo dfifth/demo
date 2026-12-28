@@ -1,103 +1,122 @@
 {
- "round": 6,
+ "round": 8,
  "loop": "d096502bfb3c1fb261427e3c57dc3aa9e16b62ecb84467fdb5781382a66a8ad2",
  "ai": {
-  "file": "bartowski/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-IQ4_XS.gguf",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "slots": 4,
-  "both": true,
-  "rooms": [
-   196608,
-   131072,
-   98304,
-   65536,
-   32768
-  ],
-  "ub": 512
+  "slots": 2
  },
  "plan": [
   {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
    "arm": "fresh",
-   "task": "strip",
+   "task": "pluck",
    "limit": 2700
   },
   {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
    "arm": "yes",
-   "task": "strip",
+   "task": "pluck",
    "limit": 2700
   },
   {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "all",
-   "task": "strip",
-   "limit": 2700
-  },
-  {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
    "arm": "fresh",
-   "task": "envlist",
+   "task": "urlfrag",
    "limit": 2700
   },
   {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
    "arm": "yes",
-   "task": "envlist",
+   "task": "urlfrag",
    "limit": 2700
   },
   {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "all",
-   "task": "envlist",
-   "limit": 2700
-  },
-  {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
    "arm": "fresh",
-   "task": "bytes",
+   "task": "enumnone",
    "limit": 2700
   },
   {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
    "arm": "yes",
-   "task": "bytes",
+   "task": "enumnone",
    "limit": 2700
   },
   {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "all",
-   "task": "bytes",
-   "limit": 2700
-  },
-  {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
    "arm": "fresh",
-   "task": "source",
+   "task": "enummem",
    "limit": 2700
   },
   {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
    "arm": "yes",
-   "task": "source",
+   "task": "enummem",
    "limit": 2700
   },
   {
-   "ai": "click",
+   "ai": "marsh",
    "run": "real.mjs",
-   "arm": "all",
-   "task": "source",
+   "arm": "fresh",
+   "task": "partial",
+   "limit": 2700
+  },
+  {
+   "ai": "marsh",
+   "run": "real.mjs",
+   "arm": "yes",
+   "task": "partial",
+   "limit": 2700
+  },
+  {
+   "ai": "marsh",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "phantom",
+   "limit": 2700
+  },
+  {
+   "ai": "marsh",
+   "run": "real.mjs",
+   "arm": "yes",
+   "task": "phantom",
+   "limit": 2700
+  },
+  {
+   "ai": "marsh",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "constreq",
+   "limit": 2700
+  },
+  {
+   "ai": "marsh",
+   "run": "real.mjs",
+   "arm": "yes",
+   "task": "constreq",
+   "limit": 2700
+  },
+  {
+   "ai": "marsh",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "delta",
+   "limit": 2700
+  },
+  {
+   "ai": "marsh",
+   "run": "real.mjs",
+   "arm": "yes",
+   "task": "delta",
    "limit": 2700
   }
  ]
