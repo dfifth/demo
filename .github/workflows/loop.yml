@@ -1,0 +1,31 @@
+name: loop
+on:
+  issues:
+    types: [labeled] # a task starts as soon as it gets the label
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+  pull-requests: write
+concurrency: loop
+jobs:
+  loop:
+    if: github.event_name != 'issues' || github.event.label.name == 'loop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          fetch-depth: 3000
+      - name: get the loop
+        run: |
+          curl -fsL "$LOOP_FILE" -o "$RUNNER_TEMP/loop.mjs" || { echo "the file of the loop is missing"; exit 1; }
+          echo "88befd244dfc2e46a97c551dde770ce899547213d4d9762f6ab22a89b22a82ad  $RUNNER_TEMP/loop.mjs" | sha256sum --check
+        env:
+          LOOP_FILE: ${{ secrets.LOOP_FILE }}
+      - name: work
+        run: node "$RUNNER_TEMP/loop.mjs" night
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          CUSTOM_API_KEY: ${{ secrets.CUSTOM_API_KEY }}

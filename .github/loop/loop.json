@@ -1,0 +1,10 @@
+{
+  "worker": "custom:@cf/openai/gpt-oss-120b",
+  "checker": "custom:@cf/google/gemma-4-26b-a4b-it",
+  "dollars": 1,
+  "label": "loop",
+  "tasks": 2,
+  "checks": [
+    "npm test"
+  ]
+}
