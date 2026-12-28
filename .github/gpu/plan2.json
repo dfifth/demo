@@ -1,5 +1,5 @@
 {
- "round": 3,
+ "round": 6,
  "loop": "d096502bfb3c1fb261427e3c57dc3aa9e16b62ecb84467fdb5781382a66a8ad2",
  "ai": {
   "file": "bartowski/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-IQ4_XS.gguf",
@@ -26,14 +26,14 @@
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "none",
+   "arm": "yes",
    "task": "strip",
    "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "said",
+   "arm": "all",
    "task": "strip",
    "limit": 2700
   },
@@ -47,14 +47,14 @@
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "none",
+   "arm": "yes",
    "task": "envlist",
    "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "said",
+   "arm": "all",
    "task": "envlist",
    "limit": 2700
   },
@@ -68,14 +68,14 @@
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "none",
+   "arm": "yes",
    "task": "bytes",
    "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "said",
+   "arm": "all",
    "task": "bytes",
    "limit": 2700
   },
@@ -89,14 +89,14 @@
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "none",
+   "arm": "yes",
    "task": "source",
    "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "said",
+   "arm": "all",
    "task": "source",
    "limit": 2700
   }
