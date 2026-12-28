@@ -17,7 +17,7 @@ jobs:
   try:
     needs: plan
     name: ${{ matrix.one.ai }} ${{ matrix.one.arm }} ${{ matrix.one.task }}
-    runs-on: ubuntu-24.04-arm
+    runs-on: ${{ matrix.one.kind == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-latest' }}
     timeout-minutes: 45
     strategy:
       fail-fast: false
@@ -34,8 +34,8 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/ai/env" && cd "$RUNNER_TEMP/ai"
           curl -fsSL --retry 3 "https://huggingface.co/$FILE" -o ai.gguf &
-          gh release download b13731 -R ggml-org/llama.cpp -p '*bin-ubuntu-arm64.*' || gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-arm64.*'
-          tar xf llama-*ubuntu-arm64* -C env
+          gh release download b13731 -R ggml-org/llama.cpp -p "*bin-ubuntu-$KIND.*" || gh release download -R ggml-org/llama.cpp -p "*bin-ubuntu-$KIND.*"
+          tar xf llama-*ubuntu-$KIND* -C env
           wait %1
           nohup "$(find env -name llama-server -type f | head -1)" -m ai.gguf --alias open -c 40960 -np 1 -t 4 -ub 1024 --host 127.0.0.1 --port 9400 --spec-type ngram-mod --cache-ram 1024 $FLAGS > server.log 2>&1 &
           for i in $(seq 1 120); do curl -s 127.0.0.1:9400/health | grep -q ok && exit 0; sleep 1; done
@@ -44,6 +44,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           FILE: ${{ matrix.one.file }}
           FLAGS: ${{ matrix.one.flags }}
+          KIND: ${{ matrix.one.kind }}
       - name: work
         run: node .github/try/run.mjs "$RUNNER_TEMP/loop.mjs" "$ARM" "$TASK"
         env:
