@@ -28,13 +28,15 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/ai" && cd "$RUNNER_TEMP/ai"
           curl -fsSL --retry 3 "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf" -o ai.gguf &
-          curl -fsSL --retry 3 https://conda.anaconda.org/conda-forge/linux-64/micromamba-2.10.0-1.tar.bz2 | tar xj bin/micromamba
-          bin/micromamba create -y -q -r "$PWD/root" -p "$PWD/env" --override-channels -c conda-forge "llama.cpp=13731=cpu*"
+          gh release download b13731 -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.*' || gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.*'
+          ls; mkdir -p env; tar xf llama-*ubuntu-x64* -C env || unzip -q llama-*ubuntu-x64* -d env
           wait %1
           echo "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901  ai.gguf" | sha256sum --check
-          nohup env/bin/llama-server -m ai.gguf --alias open -c 49152 -np 1 -t 4 -ub 1024 --host 127.0.0.1 --port 9400 --reasoning-effort low --spec-type ngram-mod --cache-ram 1024 > server.log 2>&1 &
+          nohup "$(find env -name llama-server -type f | head -1)" -m ai.gguf --alias open -c 49152 -np 1 -t 4 -ub 1024 --host 127.0.0.1 --port 9400 --reasoning-effort low --spec-type ngram-mod --cache-ram 1024 > server.log 2>&1 &
           for i in $(seq 1 120); do curl -s 127.0.0.1:9400/health | grep -q ok && exit 0; sleep 1; done
           tail -20 server.log; exit 1
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: work
         run: node "$RUNNER_TEMP/loop.mjs" night
         env:
