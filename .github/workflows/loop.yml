@@ -21,7 +21,7 @@ jobs:
       - name: get the loop
         run: |
           curl -fsL "$LOOP_FILE" -o "$RUNNER_TEMP/loop.mjs" || { echo "the file of the loop is missing"; exit 1; }
-          echo "bc4f394cdff73acb374a1a19db93c8919d2b40e37f8387a701e5c322647569a6  $RUNNER_TEMP/loop.mjs" | sha256sum --check
+          echo "c823053affc1074088fd240e723672e351a10b05c62e5f642350023aa3b4bd13  $RUNNER_TEMP/loop.mjs" | sha256sum --check
         env:
           LOOP_FILE: ${{ secrets.LOOP_FILE }}
       - name: start an open ai on this machine
