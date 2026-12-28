@@ -1,0 +1,104 @@
+{
+ "round": 3,
+ "loop": "5698d46e669eeb14d7ed4073e8f44270cc45cc7c84b507a78c7a9fdb8c611dd0",
+ "ai": {
+  "file": "bartowski/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-IQ4_XS.gguf",
+  "flags": "--reasoning-effort low",
+  "slots": 4,
+  "both": true,
+  "rooms": [
+   196608,
+   131072,
+   98304,
+   65536,
+   32768
+  ],
+  "ub": 512
+ },
+ "plan": [
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "strip",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "strip",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "said",
+   "task": "strip",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "envlist",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "envlist",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "said",
+   "task": "envlist",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "bytes",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "bytes",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "said",
+   "task": "bytes",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "source",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "source",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "said",
+   "task": "source",
+   "limit": 2700
+  }
+ ]
+}

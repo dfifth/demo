@@ -54,5 +54,41 @@
  "path": {
   "commit": "e1fd5946a",
   "task": "click.edit doesn't take a Path\n\nclick.edit(filename=pathlib.Path(\"a.txt\")) fails. It must take path objects (os.PathLike) like strings, a single one and also in a list."
+ },
+ "envlist": {
+  "commit": "c53d3732",
+  "task": "show_envvar shows lists and empty names wrongly\n\nclick.Option([\"--units\"], envvar=[\"WEATHER_UNITS\", \"UNITS\"], show_envvar=True, required=True): when the option is missing, the error message shows the list as python writes it. It must name every variable, each in quotes: \"Error: Missing option '--units' (env var: 'WEATHER_UNITS', 'UNITS').\" The same for a tuple, and for a list with one name: (env var: 'UNITS'). An empty envvar ([] or \"\") must count as none: nothing about it in that message, and no \"[env var: ]\" in the help page. If there is an auto_envvar_prefix, the help page shows the name made from it, as it does without envvar."
+ },
+ "helprec": {
+  "commit": "05f6fd0d",
+  "task": "Argument.get_help_record gives None\n\nFor an argument without help, Argument.get_help_record(ctx) returns None, so everybody who builds a help page has to handle that case. It must always return a pair, with an empty text when there is no help: (\"SRC\", \"\"). With help it stays (\"SRC\", \"Source path\"). The help page of a command must look as before."
+ },
+ "strip": {
+  "commit": "93ba0075",
+  "task": "confirm() and prompt() write colour codes where there are no colours\n\nclick.confirm(click.style(\"Hello World!\", fg=\"green\")) and click.prompt(click.style(\"Name\", fg=\"green\")) write the colour codes also when the output doesn't support them. echo() takes them out there, and these two must do the same: \"Hello World! [y/N]: \" and \"Name: \" without codes when colour is off, and with the codes when it is on. CliRunner.invoke(cli, color=False) and color=True show it."
+ },
+ "depr": {
+  "commit": "82f377c5",
+  "task": "one space too much before (DEPRECATED)\n\nA command with deprecated=True and help=\"\" or no help at all shows its label in its help page with one space too much in front. The same for an option with help=\"\" and deprecated=True: get_help_record gives \" (DEPRECATED)\". Without a help text there must be only the label, \"(DEPRECATED)\" or \"(DEPRECATED: USE B INSTEAD)\", at the usual place."
+ },
+ "bytes": {
+  "commit": "4d3db84b",
+  "task": "echo(b\"\") into a binary file fails\n\nclick.echo(b\"\", file) with file = io.BytesIO() fails, while click.echo(b\"x\", file) works. With empty bytes only the line end must be written: file.getvalue() is b\"\\n\" then."
+ },
+ "source": {
+  "commit": "7d05a59b",
+  "task": "get_parameter_source() gives None in types and eager callbacks\n\nctx.get_parameter_source(name) returns None while the parameter itself is being worked on: inside ParamType.convert() and inside the callback of an option with is_eager=True. It must give the right source there, like DEFAULT or COMMANDLINE. When several options share one parameter name, the source that is kept in the end must still be the one of the option whose value wins."
+ },
+ "comp": {
+  "commit": "32ae2acd",
+  "task": "shell completion of an enum choice suggests wrong names\n\nFor an option with type=click.Choice(MyEnum) the shell completion suggests \"MyEnum.foo\". It must suggest what one can really type: \"foo\", the normalized name that the choice compares with. With case_sensitive=False these names are in lower case: for click.Choice([\"Au\", \"al\", \"Bc\"], case_sensitive=False) the input \"a\" gives \"au\" and \"al\"."
+ },
+ "hideerr": {
+  "commit": "a09c1c65",
+  "task": "prompt with hide_input=True hides the reason too\n\nWhen a prompt with hide_input=True gets a value that its type rejects, it always says \"Error: The value you entered was invalid.\" It must show the message of the type instead: \"Error: Password must be at least 4 characters\". What was typed must never be seen. When the message holds the value in quotes, as the built-in types write it, stars stand in its place: \"Error: '***' is not a valid integer.\" When the message holds the value in any other way, the old general sentence stays."
+ },
+ "defmap": {
+  "commit": "3a3e0350",
+  "task": "a text in default_map for an option with two values\n\nWith default_map={\"point\": \"3 4\"} an option with nargs=2 and type=int fails. The text must be split like the text of an environment variable: (3, 4). The same for type=(str, str): \"hello world\" gives (\"hello\", \"world\"). Tuples and lists in default_map and values from the command line work as before."
  }
 }
