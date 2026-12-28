@@ -1,6 +1,6 @@
 {
  "round": 2,
- "loop": "fd816e37a44f39d85d55c9412db7ac3c96ee5d6a168df3c6727cc0f4df140caa",
+ "loop": "ba91361ea15cf3c1c89dba680d98b9169e85d1b8c4a644be84e81e1f4257f102",
  "ai": {
   "file": "bartowski/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-IQ4_XS.gguf",
   "flags": "--reasoning-effort low",
