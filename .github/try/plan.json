@@ -82,40 +82,5 @@
   "flags": "--reasoning-effort low",
   "arm": "said",
   "task": "gift"
- },
- {
-  "ai": "gemma26",
-  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
-  "flags": "--reasoning-budget 0",
-  "arm": "said",
-  "task": "italy"
- },
- {
-  "ai": "gemma26",
-  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
-  "flags": "--reasoning-budget 0",
-  "arm": "said",
-  "task": "most"
- },
- {
-  "ai": "gemma26",
-  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
-  "flags": "--reasoning-budget 0",
-  "arm": "said",
-  "task": "parts"
- },
- {
-  "ai": "gemma26",
-  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
-  "flags": "--reasoning-budget 0",
-  "arm": "said",
-  "task": "loyal"
- },
- {
-  "ai": "gemma26",
-  "file": "unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q3_K_M.gguf",
-  "flags": "--reasoning-budget 0",
-  "arm": "said",
-  "task": "count"
  }
 ]

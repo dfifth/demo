@@ -11,7 +11,7 @@ concurrency: loop
 jobs:
   loop:
     if: github.event_name != 'issues' || github.event.label.name == 'loop'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm # four full cores, almost twice as fast for an ai
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
@@ -21,15 +21,15 @@ jobs:
       - name: get the loop
         run: |
           curl -fsL "$LOOP_FILE" -o "$RUNNER_TEMP/loop.mjs" || { echo "the file of the loop is missing"; exit 1; }
-          echo "e46d53d405a238aeb75d6cbedb3273bd3995175ced765d2ca8aa1362f92f06eb  $RUNNER_TEMP/loop.mjs" | sha256sum --check
+          echo "b997568a384a64c6a76fdef04c58d18c4dc4d318662a2dea11ec095dbf3126e2  $RUNNER_TEMP/loop.mjs" | sha256sum --check
         env:
           LOOP_FILE: ${{ secrets.LOOP_FILE }}
       - name: start an open ai on this machine
         run: |
           mkdir -p "$RUNNER_TEMP/ai" && cd "$RUNNER_TEMP/ai"
           curl -fsSL --retry 3 "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf" -o ai.gguf &
-          gh release download b13731 -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.*' || gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-x64.*'
-          ls; mkdir -p env; tar xf llama-*ubuntu-x64* -C env || unzip -q llama-*ubuntu-x64* -d env
+          gh release download b13731 -R ggml-org/llama.cpp -p '*bin-ubuntu-arm64.*' || gh release download -R ggml-org/llama.cpp -p '*bin-ubuntu-arm64.*'
+          ls; mkdir -p env; tar xf llama-*ubuntu-arm64* -C env || unzip -q llama-*ubuntu-arm64* -d env
           wait %1
           echo "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901  ai.gguf" | sha256sum --check
           nohup "$(find env -name llama-server -type f | head -1)" -m ai.gguf --alias open -c 49152 -np 1 -t 4 -ub 1024 --host 127.0.0.1 --port 9400 --reasoning-effort low --spec-type ngram-mod --cache-ram 1024 > server.log 2>&1 &
