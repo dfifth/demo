@@ -2,7 +2,7 @@ name: try
 on:
   push:
     branches: [main]
-    paths: [".github/try/**"]
+    paths: [".github/try/plan.json"]
 permissions:
   contents: read
 jobs:

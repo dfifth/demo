@@ -1,0 +1,185 @@
+{
+ "round": 1,
+ "loop": "9d60e822b17ca772bf100afb41edb8414bcac56a4ad1708d865f2c852d7efc6c",
+ "ai": {
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "slots": 2
+ },
+ "plan": [
+  {
+   "ai": "oss20",
+   "arm": "said",
+   "task": "italy"
+  },
+  {
+   "ai": "oss20",
+   "arm": "said",
+   "task": "parts"
+  },
+  {
+   "ai": "oss20",
+   "arm": "said",
+   "task": "loyal"
+  },
+  {
+   "ai": "oss20",
+   "arm": "said",
+   "task": "count"
+  },
+  {
+   "ai": "oss20",
+   "arm": "said",
+   "task": "gift"
+  },
+  {
+   "ai": "oss20",
+   "arm": "said",
+   "task": "most"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "envvar"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "enums"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "suffix"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "hint"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "showdef"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "flagval"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "funcmsg"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "usage"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "ansi"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "color"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "order"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "pager"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "bar"
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "none",
+   "task": "path"
+  },
+  {
+   "ai": "oss20",
+   "arm": "none",
+   "task": "italy"
+  },
+  {
+   "ai": "oss20",
+   "arm": "none",
+   "task": "parts"
+  },
+  {
+   "ai": "oss20",
+   "arm": "none",
+   "task": "loyal"
+  },
+  {
+   "ai": "oss20",
+   "arm": "none",
+   "task": "count"
+  },
+  {
+   "ai": "oss20",
+   "arm": "none",
+   "task": "gift"
+  },
+  {
+   "ai": "oss20",
+   "arm": "none",
+   "task": "most"
+  },
+  {
+   "ai": "oss20",
+   "arm": "guide",
+   "task": "italy"
+  },
+  {
+   "ai": "oss20",
+   "arm": "guide",
+   "task": "parts"
+  },
+  {
+   "ai": "oss20",
+   "arm": "guide",
+   "task": "loyal"
+  },
+  {
+   "ai": "oss20",
+   "arm": "guide",
+   "task": "count"
+  },
+  {
+   "ai": "oss20",
+   "arm": "guide",
+   "task": "gift"
+  },
+  {
+   "ai": "oss20",
+   "arm": "guide",
+   "task": "most"
+  }
+ ]
+}
