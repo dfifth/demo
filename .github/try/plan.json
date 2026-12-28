@@ -5,7 +5,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "said",
   "task": "color"
  },
@@ -15,7 +15,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "none",
   "task": "color"
  },
@@ -25,7 +25,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "said",
   "task": "path"
  },
@@ -35,7 +35,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "none",
   "task": "path"
  },
@@ -45,7 +45,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "said",
   "task": "funcmsg"
  },
@@ -55,7 +55,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "none",
   "task": "funcmsg"
  },
@@ -65,7 +65,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "said",
   "task": "usage"
  },
@@ -75,7 +75,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "none",
   "task": "usage"
  },
@@ -85,7 +85,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "said",
   "task": "ansi"
  },
@@ -95,7 +95,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "none",
   "task": "ansi"
  },
@@ -105,7 +105,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "said",
   "task": "bar"
  },
@@ -115,7 +115,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "none",
   "task": "bar"
  },
@@ -125,7 +125,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "said",
   "task": "pager"
  },
@@ -135,7 +135,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low -c 49152",
-  "round": 7,
+  "round": 8,
   "arm": "none",
   "task": "pager"
  }
