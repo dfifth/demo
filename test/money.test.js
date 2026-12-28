@@ -12,7 +12,6 @@ test("format negative amounts", () => {
   assert.equal(format(-405), "-4.05 €");
 });
 
-// cash rounding
 import { cash } from "../src/money.js";
 
 test("cash rounds to nearest 5 cents", () => {
