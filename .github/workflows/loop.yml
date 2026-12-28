@@ -12,7 +12,7 @@ jobs:
   loop:
     if: github.event_name != 'issues' || github.event.label.name == 'loop'
     runs-on: ubuntu-24.04-arm # four full cores, almost twice as fast for an ai
-    timeout-minutes: 60
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
         with:
