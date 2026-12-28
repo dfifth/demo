@@ -1,29 +1,142 @@
 [
  {
-  "ai": "speed",
-  "run": "speed.mjs",
+  "ai": "click",
+  "run": "real.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "",
-  "arm": "release",
-  "task": "read"
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "envvar"
  },
  {
-  "ai": "speed",
-  "run": "speed.mjs",
+  "ai": "click",
+  "run": "real.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "",
-  "arm": "own",
-  "task": "read"
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "enums"
  },
  {
-  "ai": "speed",
-  "run": "speed.mjs",
+  "ai": "click",
+  "run": "real.mjs",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "",
-  "arm": "kleidi",
-  "task": "read"
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "suffix"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "hint"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "showdef"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "flagval"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "funcmsg"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "usage"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "ansi"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "color"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "order"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "pager"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "bar"
+ },
+ {
+  "ai": "click",
+  "run": "real.mjs",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low -c 81920",
+  "round": 3,
+  "arm": "none",
+  "task": "path"
  }
 ]
