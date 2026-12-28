@@ -4,7 +4,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
+  "round": 4,
   "arm": "said",
   "task": "italy"
  },
@@ -13,7 +13,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
+  "round": 4,
   "arm": "said",
   "task": "most"
  },
@@ -22,7 +22,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
+  "round": 4,
   "arm": "said",
   "task": "parts"
  },
@@ -31,7 +31,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
+  "round": 4,
   "arm": "said",
   "task": "loyal"
  },
@@ -40,7 +40,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
+  "round": 4,
   "arm": "said",
   "task": "count"
  },
@@ -49,7 +49,7 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
+  "round": 4,
   "arm": "said",
   "task": "gift"
  },
@@ -58,8 +58,8 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
-  "arm": "none",
+  "round": 4,
+  "arm": "guide",
   "task": "italy"
  },
  {
@@ -67,8 +67,8 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
-  "arm": "none",
+  "round": 4,
+  "arm": "guide",
   "task": "most"
  },
  {
@@ -76,8 +76,8 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
-  "arm": "none",
+  "round": 4,
+  "arm": "guide",
   "task": "parts"
  },
  {
@@ -85,8 +85,8 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
-  "arm": "none",
+  "round": 4,
+  "arm": "guide",
   "task": "loyal"
  },
  {
@@ -94,8 +94,8 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
-  "arm": "none",
+  "round": 4,
+  "arm": "guide",
   "task": "count"
  },
  {
@@ -103,8 +103,8 @@
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "round": 3,
-  "arm": "none",
+  "round": 4,
+  "arm": "guide",
   "task": "gift"
  }
 ]
