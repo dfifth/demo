@@ -1,4 +1,5 @@
 import { test } from "node:test";
+import { cash } from "../src/money.js";
 import assert from "node:assert/strict";
 import { format } from "../src/money.js";
 
@@ -12,11 +13,7 @@ test("format negative amounts", () => {
   assert.equal(format(-405), "-4.05 €");
 });
 
-import { cash } from "../src/money.js";
-
-
-
-
+// import cash moved to top
 
 test("cash rounds to nearest 5 cents", () => {
   assert.equal(cash(1232), 1230); // 12.32 € -> 12.30 €
