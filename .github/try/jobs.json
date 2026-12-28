@@ -1,0 +1,58 @@
+{
+ "envvar": {
+  "commit": "0be2bd385",
+  "task": "wrong hint about an environment variable\n\nAn option with show_envvar=True but without envvar= shows \"(env var: 'None')\" in its error message when it is missing. Without an envvar nothing about it must be shown: \"Error: Missing option '--foo'.\""
+ },
+ "enums": {
+  "commit": "eaf33a957",
+  "task": "default of an enum choice looks wrong in the help\n\nclick.Option with type=click.Choice(SomeEnum), default=SomeEnum.MD5 and show_default=True shows the value or \"HashType.MD5\" as the default in the help page. It must show the name of the member, like the choices themselves do: [default: MD5]. The same for IntEnum, StrEnum, Flag and IntFlag."
+ },
+ "suffix": {
+  "commit": "8533c966b",
+  "task": "prompt_suffix=\"\" still prints a space\n\nclick.prompt(\"Name\", prompt_suffix=\"\") and click.confirm(\"Sure\", prompt_suffix=\"\") still put a space behind the text. With an empty suffix nothing must follow. So that readline keeps working, the last character of the whole prompt is what is handed to the input function, and everything before it is written with echo: with err=True and the text \"Prompt x\", stderr gets \"Prompt \" and stdout gets \"x\"."
+ },
+ "hint": {
+  "commit": "0cd28d654",
+  "task": "\"Try '... -h' for help\" names an option that isn't the help\n\nWhen a command has an option of its own called -h, the usage error still says \"Try 'cli foo -h' for help.\", if help_option_names is [\"-h\", \"--help\"]. The hint must only name a help option that this command really has. If several are left, take the longest name, so \"Try 'cli foo --help' for help.\" If none is left, there is no such line at all."
+ },
+ "showdef": {
+  "commit": "76552ff1e",
+  "task": "show_default=\"text\" isn't used in prompts\n\nIn the help page an option with show_default=\"custom\" shows (custom) in place of the real default. When the same option asks with prompt=True, the prompt shows the real default. It must show the text there too: \"Arg1 [(custom)]: \". The same for click.prompt(..., show_default=\"custom\"), also when there is no default at all. An empty text shows no default."
+ },
+ "flagval": {
+  "commit": "ebcd548d5",
+  "task": "flag_value with is_flag=False is ignored\n\n@click.option(\"--name\", is_flag=False, flag_value=\"Flag\", default=\"Default\"): calling it with \"--name\" and no value fails with \"Option '--name' requires an argument.\" It must give flag_value then. \"--name x\" gives x, and leaving it out gives the default."
+ },
+ "funcmsg": {
+  "commit": "fc6c7c47e",
+  "task": "the message of a ValueError in a type function is lost\n\nWhen a function is used as a type (type=parse) and raises ValueError(\"bad value: nope\"), the user only sees the value, \"nope\", and not the message. The message of the ValueError must be shown. If it has no message, show the value as now."
+ },
+ "usage": {
+  "commit": "3bb230dcd",
+  "task": "write_usage without arguments writes an empty line\n\nHelpFormatter().write_usage(\"Program\") writes only an empty line. It must write \"Usage: Program\" and a line end, without a space at the end. The same with a prefix of one's own (\"Run: Program\"), with an indentation, and when the name is longer than the width. With arguments nothing changes."
+ },
+ "ansi": {
+  "commit": "fe3ad76e5",
+  "task": "prompt() and confirm() print colour codes where there is no colour\n\nclick.prompt(click.style(\"Name\", fg=\"green\")) and click.confirm(...) write the colour codes even when the output doesn't support colours, for example into a file, or in CliRunner without color=True. echo() takes them out there. The prompt has to do the same, and must keep them where colours are on."
+ },
+ "color": {
+  "commit": "8a4ce8425",
+  "task": "style() ignores colour 0 and accepts nonsense\n\nclick.style(\"x\", fg=0) gives no colour, although 0 is a valid number of the 256 colours. The same for bg. And wrong values are accepted or fail in odd ways. Allowed are the known names, whole numbers from 0 to 255, and a tuple or list of three whole numbers from 0 to 255. True and False aren't numbers here. For everything else, also an empty string, raise ValueError with \"Unknown color\" and the value. None still means no colour."
+ },
+ "order": {
+  "commit": "9c4dfdaeb",
+  "task": "the help option names come in a random order\n\nCommand.get_help_option_names(ctx) gives the names in another order from one run of Python to the next. They must come in the order of ctx.help_option_names, each only once, and without the names that a parameter of the command uses for itself."
+ },
+ "pager": {
+  "commit": "8b44edfff",
+  "task": "get_pager_file fails on Windows\n\nOn Windows, where the pager gets a temporary file, writing text to click.get_pager_file() fails with \"TypeError: a bytes-like object is required, not 'str'\". It must take text there, like everywhere else, and color=False must take the colour codes out there too, while color=True keeps them. echo_via_pager must go on working."
+ },
+ "bar": {
+  "commit": "150d1071d",
+  "task": "progress bar ends at 14/20\n\nwith click.progressbar(range(20), show_pos=True, update_min_steps=7) as bar: for _ in bar: pass. At the end it says 14/20, and bar.pos is 14. At the end it must be at 20/20 for every update_min_steps, also when one drives it with bar.update(1), and when update_min_steps is larger than the length."
+ },
+ "path": {
+  "commit": "e1fd5946a",
+  "task": "click.edit doesn't take a Path\n\nclick.edit(filename=pathlib.Path(\"a.txt\")) fails. It must take path objects (os.PathLike) like strings, a single one and also in a list."
+ }
+}

@@ -18,7 +18,7 @@ jobs:
     needs: plan
     name: ${{ matrix.one.ai }} ${{ matrix.one.arm }} ${{ matrix.one.task }}
     runs-on: ${{ matrix.one.kind == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-latest' }}
-    timeout-minutes: 45
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       max-parallel: 18
@@ -46,8 +46,9 @@ jobs:
           FLAGS: ${{ matrix.one.flags }}
           KIND: ${{ matrix.one.kind }}
       - name: work
-        run: node .github/try/run.mjs "$RUNNER_TEMP/loop.mjs" "$ARM" "$TASK"
+        run: node ".github/try/$RUN" "$RUNNER_TEMP/loop.mjs" "$ARM" "$TASK"
         env:
+          RUN: ${{ matrix.one.run || 'run.mjs' }}
           ARM: ${{ matrix.one.arm }}
           TASK: ${{ matrix.one.task }}
       - name: how fast the ai was
