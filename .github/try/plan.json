@@ -3,13 +3,7 @@
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "arm": "none",
-  "task": "italy"
- },
- {
-  "ai": "oss20",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "said",
   "task": "italy"
  },
@@ -17,13 +11,15 @@
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "none",
-  "task": "most"
+  "task": "italy"
  },
  {
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "said",
   "task": "most"
  },
@@ -31,13 +27,15 @@
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "none",
-  "task": "parts"
+  "task": "most"
  },
  {
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "said",
   "task": "parts"
  },
@@ -45,13 +43,15 @@
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "none",
-  "task": "loyal"
+  "task": "parts"
  },
  {
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "said",
   "task": "loyal"
  },
@@ -59,13 +59,15 @@
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "none",
-  "task": "count"
+  "task": "loyal"
  },
  {
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "said",
   "task": "count"
  },
@@ -73,14 +75,24 @@
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
+  "round": 2,
   "arm": "none",
+  "task": "count"
+ },
+ {
+  "ai": "oss20",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 2,
+  "arm": "said",
   "task": "gift"
  },
  {
   "ai": "oss20",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
-  "arm": "said",
+  "round": 2,
+  "arm": "none",
   "task": "gift"
  }
 ]
