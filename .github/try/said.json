@@ -1,0 +1,5 @@
+[
+ "for “preserve help option order”: no. there is no test with it. every change here gets a test in tests/ that fails without it.",
+ "for “preserve help option order”: no. it is missing in the changelog. every change that a user can notice gets its line there, in the part of the version that isn’t out yet, at the end of the list and written like the ones above it.",
+ "in src/click/core.py, for “preserve help option order”: when a public function behaves differently from now on, its docstring says so with “versionchanged” and the version that isn’t out yet, like in the other functions."
+]
