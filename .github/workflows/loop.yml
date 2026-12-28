@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  issues: read
+  issues: write
   pull-requests: write
 concurrency: loop
 jobs:
@@ -21,7 +21,7 @@ jobs:
       - name: get the loop
         run: |
           curl -fsL "$LOOP_FILE" -o "$RUNNER_TEMP/loop.mjs" || { echo "the file of the loop is missing"; exit 1; }
-          echo "88befd244dfc2e46a97c551dde770ce899547213d4d9762f6ab22a89b22a82ad  $RUNNER_TEMP/loop.mjs" | sha256sum --check
+          echo "a82a30e37633f26a61d5902d9d0b5eb5d5e91a1dc2e18fa3c4ca4e2a25791694  $RUNNER_TEMP/loop.mjs" | sha256sum --check
         env:
           LOOP_FILE: ${{ secrets.LOOP_FILE }}
       - name: work
