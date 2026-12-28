@@ -1,50 +1,110 @@
 [
  {
-  "ai": "gemma4b",
-  "kind": "x64",
-  "file": "unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf",
-  "flags": "--reasoning-budget 0 -t 3",
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
   "arm": "said",
   "task": "italy"
  },
  {
-  "ai": "gemma4b",
-  "kind": "x64",
-  "file": "unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf",
-  "flags": "--reasoning-budget 0 -t 3",
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
   "arm": "said",
   "task": "most"
  },
  {
-  "ai": "gemma4b",
-  "kind": "x64",
-  "file": "unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf",
-  "flags": "--reasoning-budget 0 -t 3",
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
   "arm": "said",
   "task": "parts"
  },
  {
-  "ai": "gemma4b",
-  "kind": "x64",
-  "file": "unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf",
-  "flags": "--reasoning-budget 0 -t 3",
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
   "arm": "said",
   "task": "loyal"
  },
  {
-  "ai": "gemma4b",
-  "kind": "x64",
-  "file": "unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf",
-  "flags": "--reasoning-budget 0 -t 3",
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
   "arm": "said",
   "task": "count"
  },
  {
-  "ai": "gemma4b",
-  "kind": "x64",
-  "file": "unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_0.gguf",
-  "flags": "--reasoning-budget 0 -t 3",
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
   "arm": "said",
+  "task": "gift"
+ },
+ {
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
+  "arm": "none",
+  "task": "italy"
+ },
+ {
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
+  "arm": "none",
+  "task": "most"
+ },
+ {
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
+  "arm": "none",
+  "task": "parts"
+ },
+ {
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
+  "arm": "none",
+  "task": "loyal"
+ },
+ {
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
+  "arm": "none",
+  "task": "count"
+ },
+ {
+  "ai": "oss20",
+  "kind": "arm64",
+  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
+  "flags": "--reasoning-effort low",
+  "round": 3,
+  "arm": "none",
   "task": "gift"
  }
 ]
