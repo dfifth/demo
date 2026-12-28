@@ -1,5 +1,5 @@
 {
- "round": 2,
+ "round": 4,
  "loop": "5698d46e669eeb14d7ed4073e8f44270cc45cc7c84b507a78c7a9fdb8c611dd0",
  "ai": {
   "file": "bartowski/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-IQ4_XS.gguf",
@@ -19,170 +19,86 @@
   {
    "ai": "click",
    "run": "real.mjs",
-   "arm": "none",
-   "task": "order"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "order"
+   "arm": "fresh",
+   "task": "comp",
+   "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
    "arm": "none",
-   "task": "color"
+   "task": "comp",
+   "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
    "arm": "said",
-   "task": "color"
+   "task": "comp",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "depr",
+   "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
    "arm": "none",
-   "task": "path"
+   "task": "depr",
+   "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
    "arm": "said",
-   "task": "path"
+   "task": "depr",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "hideerr",
+   "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
    "arm": "none",
-   "task": "funcmsg"
+   "task": "hideerr",
+   "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
    "arm": "said",
-   "task": "funcmsg"
+   "task": "hideerr",
+   "limit": 2700
+  },
+  {
+   "ai": "click",
+   "run": "real.mjs",
+   "arm": "fresh",
+   "task": "helprec",
+   "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
    "arm": "none",
-   "task": "usage"
+   "task": "helprec",
+   "limit": 2700
   },
   {
    "ai": "click",
    "run": "real.mjs",
    "arm": "said",
-   "task": "usage"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "ansi"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "ansi"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "bar"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "bar"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "pager"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "pager"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "envvar"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "envvar"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "enums"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "enums"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "suffix"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "suffix"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "hint"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "hint"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "showdef"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "showdef"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "none",
-   "task": "flagval"
-  },
-  {
-   "ai": "click",
-   "run": "real.mjs",
-   "arm": "said",
-   "task": "flagval"
+   "task": "helprec",
+   "limit": 2700
   }
  ]
 }
