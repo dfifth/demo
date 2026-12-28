@@ -24,8 +24,22 @@ jobs:
           echo "e3188d2a6fb704334a8f01287bab900b351514ce76e4fd679aa2c41fa0a1b0f2  $RUNNER_TEMP/loop.mjs" | sha256sum --check
         env:
           LOOP_FILE: ${{ secrets.LOOP_FILE }}
+      - name: start an open ai on this machine
+        run: |
+          mkdir -p "$RUNNER_TEMP/ai" && cd "$RUNNER_TEMP/ai"
+          curl -fsSL --retry 3 "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/gpt-oss-20b-MXFP4.gguf" -o ai.gguf &
+          curl -fsSL --retry 3 https://conda.anaconda.org/conda-forge/linux-64/micromamba-2.10.0-1.tar.bz2 | tar xj bin/micromamba
+          bin/micromamba create -y -q -r "$PWD/root" -p "$PWD/env" --override-channels -c conda-forge "llama.cpp=13731=cpu*"
+          wait %1
+          echo "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901  ai.gguf" | sha256sum --check
+          nohup env/bin/llama-server -m ai.gguf --alias open -c 49152 -np 1 -t 4 -ub 1024 --host 127.0.0.1 --port 9400 --reasoning-effort low --spec-type ngram-mod --cache-ram 1024 > server.log 2>&1 &
+          for i in $(seq 1 120); do curl -s 127.0.0.1:9400/health | grep -q ok && exit 0; sleep 1; done
+          tail -20 server.log; exit 1
       - name: work
         run: node "$RUNNER_TEMP/loop.mjs" night
         env:
           GITHUB_TOKEN: ${{ github.token }}
           CUSTOM_API_KEY: ${{ secrets.CUSTOM_API_KEY }}
+      - name: how fast the ai was
+        if: always()
+        run: df -h / | tail -1; free -g | sed -n 2p; grep -E "eval time|n_tokens =|error" "$RUNNER_TEMP/ai/server.log" | tail -60
