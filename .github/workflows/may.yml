@@ -1,0 +1,18 @@
+name: may it open pull requests
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/may.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title=x -f head=loop/none -f base=main > answer.txt 2>&1 || true
+          cat answer.txt; if grep -q "not permitted" answer.txt; then echo "NO: the setting is off"; exit 1; else echo "YES: it may"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
