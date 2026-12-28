@@ -1,142 +1,56 @@
 [
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "envvar"
+  "flags": "--reasoning-effort low",
+  "round": 5,
+  "arm": "said",
+  "task": "italy"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "enums"
+  "flags": "--reasoning-effort low",
+  "round": 5,
+  "arm": "said",
+  "task": "most"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "suffix"
+  "flags": "--reasoning-effort low",
+  "round": 5,
+  "arm": "said",
+  "task": "parts"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "hint"
+  "flags": "--reasoning-effort low",
+  "round": 5,
+  "arm": "said",
+  "task": "loyal"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "showdef"
+  "flags": "--reasoning-effort low",
+  "round": 5,
+  "arm": "said",
+  "task": "count"
  },
  {
-  "ai": "click",
-  "run": "real.mjs",
+  "ai": "oss20",
   "kind": "arm64",
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "flagval"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "funcmsg"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "usage"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "ansi"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "color"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "order"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "pager"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "bar"
- },
- {
-  "ai": "click",
-  "run": "real.mjs",
-  "kind": "arm64",
-  "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
-  "flags": "--reasoning-effort low -c 81920 --cache-type-k q8_0 --cache-type-v q8_0",
-  "round": 2,
-  "arm": "none",
-  "task": "path"
+  "flags": "--reasoning-effort low",
+  "round": 5,
+  "arm": "said",
+  "task": "gift"
  }
 ]
