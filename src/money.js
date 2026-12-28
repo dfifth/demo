@@ -1,6 +1,14 @@
 /** Rounds to whole cents. */
 export const round = cents => Math.round(cents);
 
+/** Round to nearest 5 cents (cash). */
+export function cash(cents) {
+  const sign = Math.sign(cents);
+  const abs = Math.abs(cents);
+  const rounded = Math.round(abs / 5) * 5;
+  return sign * rounded;
+}
+
 /** 1234 -> "12.34 €" */
 /** 1234 -> "12.34 €" */
 export function format(cents) {
