@@ -12,5 +12,5 @@ try {
   assert.match(e.message, /don't ship to IT/);
 }
 
-// large order should be free
-assert.equal(shippingOf("IT", 6000), 0);
+// large order should also throw
+try { shippingOf("IT", 6000); assert.fail("expected error"); } catch(e){ assert.match(e.message,/don't ship to IT/); }
