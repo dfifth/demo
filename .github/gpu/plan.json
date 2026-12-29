@@ -1,6 +1,6 @@
 {
  "round": 9,
- "loop": "86b858d8c08514daac73f2b728a98eb55eb828a9e176ad1926e7a7d3b0391fba",
+ "loop": "4555a4db5d21d8765a0840570a4d7bec00518516fc8da1352663fd1f24e9f5a5",
  "ai": {
   "file": "ggml-org/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-MXFP4.gguf",
   "flags": "--reasoning-effort low",
