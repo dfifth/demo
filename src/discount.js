@@ -8,7 +8,8 @@ const CODES = {
 
 /** How many cents a discount code takes off. An unknown code takes nothing off. */
 export function discountOf(code, cents) {
-  const rule = CODES[code];
+  const normalized = code ? code.trim().toUpperCase() : "";
+  const rule = CODES[normalized];
   if (!rule || (rule.from && cents < rule.from)) return 0;
   return rule.percent ? round((cents * rule.percent) / 100) : rule.cents;
 }
