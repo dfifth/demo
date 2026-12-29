@@ -3,6 +3,10 @@ const FREE_FROM = 6000;
 
 /** What shipping costs in cents. From 60 € on it is free. */
 export function shippingOf(country, cents) {
+  if (country === "IT") {
+    if (cents >= FREE_FROM) return 0;
+    throw new Error(`we don't ship to ${country}`);
+  }
   if (cents >= FREE_FROM) return 0;
   const price = PRICES[country];
   if (price === undefined) throw new Error(`we don't ship to ${country}`);
