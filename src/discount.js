@@ -10,5 +10,6 @@ const CODES = {
 export function discountOf(code, cents) {
   const rule = CODES[code];
   if (!rule || (rule.from && cents < rule.from)) return 0;
-  return rule.percent ? round((cents * rule.percent) / 100) : rule.cents;
+  const discount = rule.percent ? round((cents * rule.percent) / 100) : rule.cents;
+    return Math.min(discount, cents);
 }
