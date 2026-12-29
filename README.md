@@ -7,5 +7,6 @@ the sums of a made-up web shop: prices with vat, discounts, shipping and the inv
 - `src/discount.js` knows the discount codes.
 - `src/shipping.js` says what shipping costs.
 - `src/invoice.js` writes the invoice as text.
+- `src/dates.js` says when an invoice must be paid.
 
 run the tests with `npm test`.
