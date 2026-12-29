@@ -7,5 +7,5 @@ test("an invoice is due on the 5th of the next month", () => {
 });
 
 test("an invoice of today has a due date that exists", () => {
-  assert.ok(new Date(due(new Date())) > new Date(), due(new Date()));
+  assert.ok(new Date(due(new Date())) > new Date(), "due date is in the future");
 });
